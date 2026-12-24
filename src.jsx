@@ -75,6 +75,7 @@ function App() {
         </form>
       </section>
       <small>Fictional orders and preset replies. Please leave out personal details.</small>
+      <footer><small>© {new Date().getFullYear()} Sahaay. All rights reserved.</small></footer>
     </main>
   </>
 }
